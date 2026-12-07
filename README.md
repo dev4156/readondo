@@ -1,4 +1,4 @@
-# Readondo
+# <sub><img src="assets/readondo-icon.png" width="28" height="28" alt=""></sub>&ensp;Readondo
 
 Read public Telegram channels in one feed without a Telegram account. Add channels by `@username` or `t.me` link, bookmark posts, and find them again with search.
 
