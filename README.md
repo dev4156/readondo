@@ -2,6 +2,8 @@
 
 Read public Telegram channels in one feed without a Telegram account. Add channels by `@username` or `t.me` link, bookmark posts, and find them again with search.
 
+[![Install from Chrome Web Store](assets/chrome-web-store-install.png)](https://chromewebstore.google.com/detail/readondo/iigdgbcdfeoloojkkojgfchkmadalkja)
+
 **[Download the latest release](/../../releases/latest)** · [All releases and changelogs](/../../releases)
 
 ![Readondo in dark mode with an English interface and subscriptions to Pavel Durov and Telegram News](assets/readondo-feed.png)
